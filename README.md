@@ -35,6 +35,7 @@ Monthly payment (headline), total amount repaid, cash actually received, total c
 - [ ] Replace placeholder URL everywhere if Cloudflare assigns a different subdomain.
 - [ ] Add the single Google Search Console verification meta tag (HTML comment marks the spot; do not invent a tag).
 - [ ] Google Stitch design project + Google AI Studio app for this site; save and share both links (method sections 2–3).
-- [ ] Replace 13 ad placeholders with real Adsterra banner units; verify no popunder/adult/layout issues live; never click ads.
 - [ ] Re-verify CBN Guide to Charges status and fee-cap wording.
 - [ ] Live mobile check at 390px: layout, toggle, calculator, ad slots, cross-links.
+
+- Ads implemented locally 2026-12-30: real Adsterra clean banner units (728x90/300x250/320x50/160x600) in all 13 slots via same-origin `ad-frame.html` (key/size whitelist validation). Pending: push, deploy, live verification. Note: Adsterra has no finance category (Other used) and no gambling blocklist control was found; adult ads OFF. Gambling is not claimed blocked.
